@@ -3,6 +3,7 @@ name = "emergent-worlds"
 version = "0.1.0"
 edition = "2021"
 description = "An isometric, retro pixel-art god game with emergent architecture, autonomous agents, ecology, and civilization simulation"
+default-run = "emergent-worlds"
 
 [lib]
 name = "emergent_worlds"
