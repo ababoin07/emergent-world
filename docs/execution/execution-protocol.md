@@ -4,7 +4,8 @@ Before implementation, audit the actual repository and establish baseline eviden
 
 | Record | Purpose |
 | --- | --- |
-| `ROADMAP.md` | This normative specification and active execution plan. |
+| `docs/README.md` | The normative specification hub and active execution plan. |
+| `ROADMAP.md` | Quick index linking to all specification sections and milestones. |
 | `AGENTS.md` | Persistent working rules, build/test commands, boundaries and handoff protocol. |
 | `TASKS.md` | Package IDs, actual dependencies, subtasks, status, evidence links and blockers. |
 | `ARCHITECTURE.md` | Current modules, interfaces, state ownership, save schemas and scheduler policy. |

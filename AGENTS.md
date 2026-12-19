@@ -1,5 +1,10 @@
 # AGENTS.md — Persistent working rules for Emergent Worlds
 
+## Quick start
+
+- **New session / fresh start:** Copy [PROMPT_INIT.md](PROMPT_INIT.md) into your AI agent.
+- **Resuming work:** Copy [PROMPT_RESUME.md](PROMPT_RESUME.md) into your AI agent.
+
 ## Project overview
 
 Emergent Worlds is an isometric, retro pixel-art god game with emergent architecture, autonomous agents, ecology, and civilization simulation. This document contains persistent working rules for development agents.
