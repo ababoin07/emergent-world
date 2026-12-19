@@ -2,8 +2,9 @@
 
 ## Quick start
 
-- **New session / fresh start:** Copy [PROMPT_INIT.md](PROMPT_INIT.md) into your AI agent.
-- **Autonomous loop:** Copy [PROMPT_RESUME.md](PROMPT_RESUME.md) into your AI agent — it iterates continuously until all packages are `verified` or blocked.
+- **Fresh start:** Copy [PROMPT_INIT.md](PROMPT_INIT.md) — bootstraps, then loops autonomously.
+- **Resume:** Copy [PROMPT_RESUME.md](PROMPT_RESUME.md) — verifies state, then loops autonomously.
+- Both run until all packages are `verified` or blocked.
 
 ## Project overview
 

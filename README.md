@@ -10,11 +10,11 @@ This repository contains the complete normative specification and execution plan
 
 Start here:
 
-1. **New session:** Copy [PROMPT_INIT.md](PROMPT_INIT.md) into your AI agent to initialize the project.
-2. **Autonomous loop:** Copy [PROMPT_RESUME.md](PROMPT_RESUME.md) into your AI agent — it runs continuously until all packages are done or blocked.
-3. Read [AGENTS.md](AGENTS.md) for persistent working rules.
-4. Read [docs/README.md](docs/README.md) — the specification hub.
-5. Check [TASKS.md](TASKS.md) for current work items and [PROGRESS.md](PROGRESS.md) for the latest verified state.
+1. **Fresh start:** Copy [PROMPT_INIT.md](PROMPT_INIT.md) — bootstraps the project, then loops autonomously.
+2. **Resume existing work:** Copy [PROMPT_RESUME.md](PROMPT_RESUME.md) — verifies state, then loops autonomously.
+3. Both prompts run continuously until all packages are `verified` or blocked.
+4. Read [AGENTS.md](AGENTS.md) for persistent working rules.
+5. Read [docs/README.md](docs/README.md) — the specification hub.
 
 ## Specification layout
 
