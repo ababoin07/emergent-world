@@ -1,6 +1,6 @@
-# 2. Technical and visual contract
+# Technical and visual contract
 
-### Implementation
+## Implementation
 
 Choose exactly **one** of the following stacks for all first-party engine, simulation, rendering, UI, executable tools and gameplay code:
 
@@ -14,7 +14,7 @@ Do not implement gameplay in Python, JavaScript, Lua, C# or another secondary la
 
 Maintain a separation between authoritative simulation, presentation and player commands. The renderer must never determine game state. Use stable IDs, seeded random streams, ordered updates, an authoritative integer simulation clock with independently scheduled subsystem updates, and versioned saves. Reproducibility is required within a supported build and execution configuration; cross-platform bitwise determinism is not assumed. Make a headless simulation runner and deterministic replay available early. Keep tests and tools in the chosen language.
 
-### Multirate simulation and causal scheduling (mandatory from P01)
+## Multirate simulation and causal scheduling (mandatory from P01)
 
 **A single authoritative simulation time does not imply a single update frequency.** Schedule systems, entities and individual processes according to their characteristic timescale, current state, urgency, dependencies and measured cost. Separate rendering and animation from simulation time. Never use rendered frame counts, camera distance alone, or host wall-clock speed to determine biological or social outcomes. Pause stops authoritative progression; a step advances documented simulation time; speed controls the amount of simulated time requested per real second. A slower computer may achieve lower throughput, not silently change the rules.
 
@@ -40,7 +40,7 @@ Document units, cadence, maximum staleness, wake-up triggers, numerical toleranc
 
 **Dynamic system scheduling.** Use explicit elapsed simulation time, typed state transitions and due events for civilian machines, vehicles, inventories, resource flow and maintenance. Recompute connectivity when a component or access link changes; integrate slow consumption and wear at suitable intervals, and wake affected jobs when a dependency changes. Schedule bounded work per subsystem independently of render frames and camera position. For tightly coupled flows, use a documented consistent ordering or a bounded local solver; detect unresolved cycles and report failure rather than creating resources or silently skipping effects. Keep event queues, reservations and in-flight work serializable. Compare coarse schedules with finer reference schedules, including interruption, restart and speed changes.
 
-### Spatial model and presentation
+## Spatial model and presentation
 
 - Render a **retro pixel-art isometric** world with crisp nearest-neighbor sampling, pixel-aligned drawing, restrained palettes, readable silhouettes, consistent lighting and a coherent visual scale. Use minimal, legible animation. Avoid photorealism, modern high-resolution painted sprites and visual noise.
 - Isometric projection is a view, not a limitation of the world model. Use integer grid coordinates `(x, y, z)` with logical vertical layers. Terrain is a heightfield with sparse occupancy above and, where supported, below its surface. Do not allocate a dense 3D world or require a general voxel physics engine.
@@ -51,7 +51,7 @@ Document units, cadence, maximum staleness, wake-up triggers, numerical toleranc
 
 **Sparse archaeological space.** Add a sparse record of meaningful subsurface deposits and buried structures at affected coordinates. A deposit has a vertical interval or ordering, material and formation history, links to contained or intersecting evidence, and accessibility. Extend the existing heightfield, local occupancy and section-view systems; do not allocate a dense underground volume. Distinguish an optional extensive navigable underground building system from the required limited representation of buried remains and their exposure or excavation. Where strata are disturbed or mixed, preserve that uncertainty rather than inventing a clean chronological sequence.
 
-### Art and asset policy
+## Art and asset policy
 
 **Prefer no external assets, no handcrafted whole-building sprites and no asset pack dependency.** Generate architecture and terrain procedurally from small reusable primitives: material palettes, edge and corner rules, facade modules, roof surfaces, textures, shading masks and simple pixel motifs. Generate people, equipment and vegetation through compatible layers and parameterized silhouettes. Cache generated sprites or geometry where useful. A visual variant must be reproducible from its parameters, not stored as a separate bespoke object.
 

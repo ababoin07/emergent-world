@@ -1,4 +1,4 @@
-# 1A. Open-ended emergence: shared foundations
+# Open-ended emergence: shared foundations
 
 Open-ended emergence means that the outcomes are not enumerated in advance: a discovery, association, spatial assembly or practice can become a reusable input for future discoveries. This is a design target, not a claim that arbitrary novelty, perpetual progress or literal infinity can be guaranteed. A finite machine and finite simulation time necessarily bound any particular run. A finite vocabulary can generate indefinitely extensible descriptions in the abstract if recursive composition is allowed, but syntactic variety alone is not meaningful innovation.
 
@@ -18,7 +18,7 @@ Open-ended emergence means that the outcomes are not enumerated in advance: a di
 
 **Competing purposes and technological opportunity costs.** No civilization has a predefined specialization or unique research tree. Individuals and organizations allocate finite labor, materials, learning effort and shared resources among architecture, agriculture, trade, education, arts, health, civilian infrastructure and abstract fictional security/equipment. Investment changes future capabilities; unused knowledge may decay. Different priorities can coexist within the same settlement and shift as conditions, institutions and people change. A new capability is not automatically a social priority, and wealth, knowledge and power are not interchangeable measures of progress.
 
-### Expressive systems, not exhaustive realism
+## Expressive systems, not exhaustive realism
 
 The simulation should maximize coherent, useful, observable emergence per unit of player time and computation. Its finite world semantics define which phenomena are possible; no amount of recursive composition can discover a physical law absent from those semantics. Extend the vocabulary when it opens meaningful interactions, not simply to inflate a feature count. Distinguish representability, autonomous discovery, successful adoption, persistence and player comprehension. A manually constructed demonstration proves representability only.
 
@@ -26,25 +26,25 @@ Use the same principle for cognition, culture, science, spatial design, contract
 
 Every mandatory requirement must have an integrated implementation by its assigned milestone gate. Explicitly marked experimental features are not release blockers. Prefer small extensible models over an attempt to simulate the real universe or every detail of human psychology.
 
-### Cognitive emergence as a shared foundation
+## Cognitive emergence as a shared foundation
 
-The agent's intelligence is the ability to form a fallible internal model, imagine alternatives, pursue goals, learn from outcomes and reuse the resulting knowledge. Use a lightweight native symbolic or hybrid architecture; an external model, natural-language generation, unrestricted code execution and human-level general intelligence are not prerequisites. Agents share an implementation, not their private beliefs or experiences. Cognition must affect actual simulation state and remain causally inspectable. Introduce a useful minimal cognitive model in P01, expand it in P02 and alongside relevant domains, and apply Section 4C at each milestone.
+The agent's intelligence is the ability to form a fallible internal model, imagine alternatives, pursue goals, learn from outcomes and reuse the resulting knowledge. Use a lightweight native symbolic or hybrid architecture; an external model, natural-language generation, unrestricted code execution and human-level general intelligence are not prerequisites. Agents share an implementation, not their private beliefs or experiences. Cognition must affect actual simulation state and remain causally inspectable. Introduce a useful minimal cognitive model in P01, expand it in P02 and alongside relevant domains, and apply the [whole-world sign-off](../discipline/whole-world-signoff.md) at each milestone.
 
 Distinguish five achievements: a solution can be represented, an agent can discover it, an agent can execute it, others can learn it, and its effects can persist. Do not equate any one achievement with the others. Require methods for forming new contextual goals and abstractions within the simulated vocabulary rather than merely selecting scripted activities. Perfect rationality, unbounded reasoning and spontaneous discovery of semantics absent from the engine are not promised.
 
-### Vegetation as an evolving causal system
+## Vegetation as an evolving causal system
 
 Plants are not scenery or an infinite resource flag. They are populations of organisms with inherited functional and morphological variation, limited growth budgets, reproduction, environmental dependencies and historical consequences. Plant evolution changes the food, fibers, timber, habitat and soil conditions available to animals and people; their activity changes the selective environment in return. Preserve these loops even when small plants are aggregated. No fixed catalog of named species may be the sole source of diversity. Founding lineages and initial trait distributions are acceptable; subsequent viable variants must be able to arise, persist, spread or disappear through modeled processes. Do not equate cosmetic variation with functional novelty or guarantee perpetual biological evolution.
 
-### Evolving animals and shared cognitive foundations
+## Evolving animals and shared cognitive foundations
 
 Animals are living participants in history, not resource dispensers or fixed behavior labels. Model inherited functional anatomy, life history, limited cognition, social learning, ecological interactions and changing human–animal relationships using shared world semantics. Distinguish biological inheritance, individual learning and socially transmitted traditions. The mandatory model permits population divergence and abstract speciation from viable ancestral body plans; unrestricted anatomical invention and the emergence of additional civilization-capable lineages are research extensions, not promised outcomes. Never force a species to adapt, become domesticated, or advance cognitively on a timer. Extinction, coexistence, stasis, recovery and convergence are legitimate outcomes. Every expansion must preserve the causal scheduling, resource accounting, player readability and cumulative sign-off requirements.
 
-### Material history, archaeology and evolving writing
+## Material history, archaeology and evolving writing
 
 Civilizations may lose political continuity, disperse, lose their cultural institutions or disappear entirely; these outcomes are distinct and must follow actual demographic, economic, environmental and social events. Their former settlements, objects, inscriptions and manuscripts can persist, fragment, be buried, be reused, be destroyed or become unintelligible. Later inhabitants can discover and study them, reconstruct competing accounts of the past and recover or reinterpret knowledge. Archaeology is a possible emergent specialization of ordinary cognition, work, exploration, science, construction and institutional funding, not a scripted profession or a treasure-spawning minigame. The actual history, surviving physical evidence, individual interpretations and public historical consensus are separate states. The player's historical atlas can reveal authoritative retained facts but must never supply them invisibly to agents. Full natural-language simulation and dense underground voxel geology remain out of scope; bounded symbolic writing and sparse stratigraphic deposits are mandatory.
 
-### Inventions that operate over time
+## Inventions that operate over time
 
 A civilization must be able to invent not only objects, spatial assemblies and recipes, but also persistent civilian systems that perform work over time. Distinguish passive artifacts, spatial assemblies, procedures, and dynamic assemblies. These categories overlap: a workshop can contain machines, a mobile structure can contain occupied rooms, and a technique can describe how to operate or maintain an assembly. A dynamic assembly has persistent state, a declared interface, resource dependencies and observable effects. Its behavior must derive from its components and their connections rather than a finished-machine label. Previously discovered civilian components, workflows and assemblies can be reused and adapted in subsequent inventions.
 

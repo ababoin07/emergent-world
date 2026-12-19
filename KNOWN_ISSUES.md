@@ -8,4 +8,4 @@ Record reproducible defects with severity, technical debt, and deferred experime
 
 ## Deferred experimental scope
 
-Experimental features are non-blocking unless explicitly promoted by an approved scope change (see [cross-milestone discipline](docs/discipline/cross-milestone.md)).
+Experimental features are non-blocking unless explicitly promoted by an approved scope change (see [cross-milestone discipline](docs/discipline/README.md)).

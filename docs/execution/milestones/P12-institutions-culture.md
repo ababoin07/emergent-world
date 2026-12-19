@@ -6,7 +6,7 @@
 
 **Work package order:** P12.01 → P12.02 → P12.03 → P12.04 → P12.05 → P12.06 → P12.07 → P12.08 → P12.09 → P12.10.
 
-##### P12.01 — Kinship, succession and organization lifecycle
+## P12.01 — Kinship, succession and organization lifecycle
 
 **Player experience:** follow a settlement or household across generations, watch institutions and identities change, then explore ruins and trace the ancestry of a city or architectural tradition.
 
@@ -16,7 +16,7 @@ Develop kinship, inheritance, household succession, settlement identity, names, 
 
 **Package acceptance evidence:** A household and organization persist or change membership, assets and obligations across generations.
 
-##### P12.02 — Abstract fictional conflict and social consequences
+## P12.02 — Abstract fictional conflict and social consequences
 
 **Fictional battles and collective conflict (required, game-scale abstraction).** Disputes between communities may become visible stylized confrontations, or end through mediation, agreements or separation. Represent groups as abstract aggregate game entities with identity, cohesion, willingness to continue, and a bounded conflict-state machine. Use visible individual sprites with the required non-graphic animations and simple symbolic resolution rules (P12.10); outcomes can vary and alter relationships, collective confidence, occupancy, civilian activity, public resources and historical memory. Avoid detailed weapons, tactical movement systems, attack procedures, targeting logic, realistic military engineering, siege instructions or optimization of harm. Buildings remain actual inhabited places and retain their civic functions; changes to access or occupation are reflected through the ordinary world model rather than a special battle map. The player observes changing relationships and outcomes, with meaningful possibilities for de-escalation, separation, reconciliation and reconstruction. Conflicts are not mandatory, and peaceful histories must remain equally viable. The atlas records the social causes and aftermath, not tactical action sequences. A fictional battle should be engaging because the player knows the people, places and historical stakes, not because the simulation maximizes realism or violence.
 
@@ -28,7 +28,7 @@ Develop kinship, inheritance, household succession, settlement identity, names, 
 
 **Package acceptance evidence:** Validate peaceful outcomes and non-graphic abstract event consequences through actual dependencies and evidence; no tactical or engineering detail.
 
-##### P12.03 — Overlapping identities and cultural expression
+## P12.03 — Overlapping identities and cultural expression
 
 **Diverse collective identity and political economy.** Permit a person to be simultaneously a relative, resident, craftsperson, organization member, traveler and member of several cultural networks. Affiliation can change through migration, social contact and voluntary membership. Community priorities arise through proposals, persuasion, commitments, available resources and collective decisions. Institutions may fund public halls, education, trade facilities, health/care, arts or abstract fictional armament stocks with real opportunity costs. Different domains develop unevenly and change over time. Do not model realistic military doctrine, tactics, weapons engineering or harm optimization. A visible abstract battle can reflect coarse differences in fictional preparedness and group cohesion, with uncertain resolution and persistent social and economic consequences, rather than a predetermined winner or a tactical simulation. Ensure a peaceful, commercially or architecturally specialized community can thrive and have meaningful historical influence without compulsory conflict.
 
@@ -38,13 +38,13 @@ Develop kinship, inheritance, household succession, settlement identity, names, 
 
 **Package acceptance evidence:** People hold multiple affiliations; customs and meaningful objects are learned, revised and transmitted.
 
-##### P12.04 — Collective public works
+## P12.04 — Collective public works
 
 Extend collective building: communities can propose, fund, negotiate, construct and maintain halls, plazas, gates, boundary walls, towers, monuments and other public works from the same spatial vocabulary. Monumentality arises from scale, labor, materials, spatial arrangement, symbolism and cultural preferences. No unique monument asset is required. Existing urban fabric constrains later development; reuse of old walls, changes of occupancy, reconstructions, repurposing, architectural districts and layers of ruins must remain visible.
 
 **Package acceptance evidence:** A community proposes, funds and develops a multi-phase structure using ordinary components.
 
-##### P12.05 — Archives and historical atlas foundation
+## P12.05 — Archives and historical atlas foundation
 
 Introduce durable archives, plan copies, inscriptions, named buildings, oral accounts as a bounded abstract memory mechanism, and archaeological rediscovery through accessible remnants or records. Keep factual world history distinct from what agents believe or know. Let traditions and design lineages spread, diverge, disappear or be rediscovered. Historical events should refer to actual entities and changes, not fictional events invented after the fact to make a timeline look interesting.
 
@@ -52,7 +52,7 @@ Provide a Historical Atlas from the player's omniscient perspective: searchable 
 
 **Package acceptance evidence:** Preserve actual records and show player history separately from agents’ beliefs.
 
-##### P12.06 — Legitimacy, rules and justice
+## P12.06 — Legitimacy, rules and justice
 
 **Legitimacy, authority and institutional evolution.** Organizations have explicit membership, delegated responsibilities, decision procedures, claims, resource budgets and rules that can be revised through their own supported processes. Authority depends on actual recognition, agreements, perceived performance, trust and available coordination, not simply a global rank. Individuals can disagree, refuse participation, leave, seek representation or form alternative peaceful organizations according to their goals and circumstances. Model overlapping jurisdictions and affiliations, local autonomy, succession, institutional fragmentation and federation through generic rules rather than scripted political forms. Administration consumes finite time and communication capacity; large institutions can lose coherence without a scripted collapse. Keep fictional conflict outcomes abstract and non-graphic; do not implement realistic violent tactics or coercion instruction.
 
@@ -60,7 +60,7 @@ Provide a Historical Atlas from the player's omniscient perspective: searchable 
 
 **Package acceptance evidence:** An institution revises a rule, retains a precedent and handles conflicting accounts without omniscience.
 
-##### P12.07 — Distributed inquiry and long projects
+## P12.07 — Distributed inquiry and long projects
 
 **Long-horizon institutions and memory.** A collective may pursue a purpose beyond its founders' lifetimes through documents, succession, delegated tasks, funding commitments and periodic reassessment. Projects can change purpose, dissolve or fail; archives can preserve documents while losing the practical competence to use them. Let agents study historical records, compare past trends and make uncertain forecasts within the scientific model. No guaranteed prophecy, omniscient historian or scripted historical cycle. Record symbolic value separately from material utility and allow it to influence preservation, commemoration and reuse.
 
@@ -70,19 +70,19 @@ Provide a Historical Atlas from the player's omniscient perspective: searchable 
 
 **Package acceptance evidence:** A project survives succession; information and funding limitations affect its progress.
 
-##### P12.08 — Oral memory and narrative divergence
+## P12.08 — Oral memory and narrative divergence
 
 Represent oral narratives as structured claims derived from observed or reported events, with source, teller, audience, context, uncertainty and versioned ancestry. Retelling may omit, simplify, confuse or exaggerate claims within bounded transformations; narratives may also preserve facts, merge compatible accounts or be corrected by evidence. Do not rewrite the authoritative event log or manufacture a real past to match a story. Knowledge spreads only through actual interactions; competing traditions can coexist, travel with migrants and enter manuscripts through normal literacy. Cultural meaning and institutional decisions may depend on believed narratives, not omniscient truth. Include both accurate and distorted transmission, competing accounts and correction, with inspection of provenance and uncertainty. Use the same source-aware cognition and archaeology foundations; do not require a fixed storyteller profession or runtime language model.
 
 **Package acceptance evidence:** Successive retellings diverge from an actual event without modifying authoritative history; compare preservation and correction.
 
-##### P12.09 — Exile, reception and membership transitions
+## P12.09 — Exile, reception and membership transitions
 
 Represent banishment as an explicit versioned institutional decision about residency, membership or access, not deletion of an individual or forced amnesia. Record authority, scope, justification, disputed evidence, duration or review conditions where supported. The person retains identity, learned skills, portable property and personal ties; changes to claims and obligations follow ordinary legal and economic rules. Allow voluntary departure, appeal, reconciliation, return and changes of allegiance. Receiving communities may offer sanctuary, integrate newcomers, refuse entry or impose unequal obligations represented abstractly with meaningful consent, rights and social consequences; exploitation is a possible adverse institutional outcome, not a rewarded optimization goal. Avoid collective guilt, ancestry-based hostility or mandatory persecution. Track the costs and benefits of support, housing, work, social ties and knowledge exchange. Validate different reception outcomes under matched conditions, family and ownership continuity, and competing accounts in the atlas.
 
 **Package acceptance evidence:** An institutional decision changes residency and claims without erasing identity; receiving communities can accept or refuse newcomers.
 
-##### P12.10 — Animated individual fictional battles and aftermath
+## P12.10 — Animated individual fictional battles and aftermath
 
 Integrate collective conflict and individual mortality abstractions into localized, visible fictional battle events in the ordinary world, not a separate minigame or an aggregate-only population counter. A participant is a real persistent NPC with an acquired or assigned soldier/service role, ordinary biography, relationships, possessions and commitments; participation need not be permanent or inherited. A battle event can contain multiple such participants, with a coarse game-space region, identity, broad state (ongoing, ended or peacefully resolved), and non-graphic animated individual presentation as specified in this package. Individual adverse encounters may have an abstract fatal outcome attributable to another fictional participant in the event record. Apply the ordinary life-state transition exactly once; a surviving participant remains the same person. Preserve abstract collective state alongside individual outcomes, without inventing identities or deleting arbitrary civilians to reconcile totals. Keep outcome resolution symbolic and non-realistic: no weapon-use simulation, target-selection logic, tactical movement, formations, attack procedures, realistic military engineering, optimization of harm, or graphic representation. No civilian machine, signal or lighting functionality may become an operational conflict mechanic. Use abstract equipment only within its existing boundary. Peaceful resolution, withdrawal from participation, recovery and civilian protection remain meaningful outcomes. A battle location persists as an ordinary historical place with its factual event provenance, later memories and possible memorials or archaeological evidence; no tactical replay or harm ranking is required. Validate a small synthetic fictional event with persistent participants, an abstract individual lethal outcome, consistent population accounting and causal family/ownership/institutional consequences; also validate a nonlethal or peaceful outcome, save/load, and absence of global knowledge. The player's interest is the local history and consequences, not realistic violence.
 
@@ -96,5 +96,5 @@ Apply the visual acceptance and regression requirements in P15.03 from P12 onwar
 
 **Milestone-specific feature and whole-world demonstration:** Run a multi-generation interconnected world with institutional revisions, a real collective project, competing interpretations and peaceful alternatives. Observe resource commitments, succession and cultural transmission. Also demonstrate the mandatory animated on-map fictional battle and a peaceful control in P12.10, including visual and headless consistency.
 
-Apply the universal exit gate in Section 3.3 and the full Section 4C protocol before sign-off.
+Apply the [universal exit gate](../universal-exit-gate.md) and the full [whole-world sign-off](../../discipline/whole-world-signoff.md) protocol before sign-off.
 

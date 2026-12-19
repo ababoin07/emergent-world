@@ -12,4 +12,4 @@ No benchmarks have been recorded yet.
 - Save/load times
 - Long-run stability
 
-Benchmarks should be recorded at each milestone gate as required by the [universal exit gate](docs/execution/universal-exit-gate.md) (Section 3.3).
+Benchmarks should be recorded at each milestone gate as required by the [universal exit gate](docs/execution/universal-exit-gate.md) .

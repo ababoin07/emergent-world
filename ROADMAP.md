@@ -2,22 +2,21 @@
 
 **Revision 15 · Unified normative specification · 15 playable milestones · 111 work packages**
 
-This document is the single authoritative product specification and execution plan. It has been split into focused files for navigability. All requirements are mandatory unless explicitly identified as experimental or optional.
+The complete specification lives in [`docs/`](docs/). Start with the [documentation hub](docs/README.md).
 
 ## Quick links
 
-- [Product vision](docs/vision/product-vision.md) — Section 1
-- [Shared foundations](docs/vision/shared-foundations.md) — Section 1A (emergence, cognition, ecology, material history)
-- [Technical and visual contract](docs/technical-contract.md) — Section 2
-- [Execution plan overview](docs/execution/README.md) — Section 3 intro and 3.1
-- [Agent execution protocol](docs/execution/execution-protocol.md) — Section 3.2
-- [Universal exit gate](docs/execution/universal-exit-gate.md) — Section 3.3
-- [Milestones index](docs/execution/milestones/README.md) — Section 3.4 (P01–P15)
-- [Requirement ownership](docs/execution/requirement-ownership.md) — Section 3.5
-- [Cross-milestone discipline](docs/discipline/cross-milestone.md) — Section 4
-- [Validation matrix](docs/discipline/validation-matrix.md) — Section 4A
-- [High-leverage ideas and boundaries](docs/discipline/high-leverage-ideas.md) — Section 4B
-- [Whole-world sign-off protocol](docs/discipline/whole-world-signoff.md) — Section 4C
+- [Documentation hub](docs/README.md) — central navigation
+- [Product vision](docs/vision/product-vision.md)
+- [Shared foundations](docs/vision/shared-foundations.md)
+- [Technical and visual contract](docs/technical-contract.md)
+- [Execution plan](docs/execution/README.md)
+- [Agent execution protocol](docs/execution/execution-protocol.md)
+- [Universal exit gate](docs/execution/universal-exit-gate.md)
+- [Milestones P01–P15](docs/execution/milestones/README.md)
+- [Implementation discipline](docs/discipline/README.md)
+- [Validation matrix](docs/validation/README.md)
+- [Whole-world sign-off](docs/discipline/whole-world-signoff.md)
 
 ## Milestones at a glance
 
@@ -46,7 +45,7 @@ These rules apply across all milestones. See [product vision](docs/vision/produc
 - **Independent and adaptive tick rates (mandatory):** one authoritative clock, not one universal update rate. Each subsystem may use a different fixed, adaptive, or event-driven cadence.
 - **Observable fictional battles (mandatory from P12):** use WorldBox as a minimum reference for recognizable, animated on-map presentation of fictional confrontations. This is a presentation benchmark, not realistic combat physics.
 - **Playable increments:** each milestone ends in a complete, launchable game. No multi-month engine-only phase.
-- **Whole-world validation:** a milestone is not complete until the complete playable game passes integrated causal, long-run, regression and player-experience checks (see [Section 4C](docs/discipline/whole-world-signoff.md)).
+- **Whole-world validation:** a milestone is not complete until the complete playable game passes integrated causal, long-run, regression and player-experience checks (see [whole-world sign-off](docs/discipline/whole-world-signoff.md)).
 - **Combinatorial content:** prefer shared rules, material properties, topology, agent needs and reusable components over lists of special cases or fixed recipes.
 - **Explainable emergence:** events have causes; the player can inspect decisions, relationships, provenance and changes.
 - **Architecture first:** prioritize spatial construction, autonomous design, functional buildings and visible architectural history.

@@ -6,7 +6,7 @@
 
 **Work package order:** P09.01 → P09.02 → P09.03 → P09.04 → P09.05 → P09.06 → P09.07 → P09.08 → P09.09.
 
-##### P09.01 — Plant genomes and functional morphology
+## P09.01 — Plant genomes and functional morphology
 
 **Functional plant genetics and development (mandatory).** Expand P01–P02's founding lineages to compact recombinable genomes or equivalent inherited trait vectors with bounded variation, mutations, expression and development. Include tradeoffs among height, growth rate, longevity, canopy form, shade tolerance, root depth/spread, water and nutrient needs, temperature tolerance, wood/fiber properties, reproductive timing, seed size and quantity, dispersal, dormancy, edible yield and seasonal behavior. Permit clonal or sexual reproduction as appropriate to the modeled lineage, abstract pollen transfer where relevant, and viable offspring that differ from parents. Climate, soil, competition, animals and human activity influence establishment and reproduction; include drift and migration, not automatic adaptation. Preserve correlated trait tradeoffs through explicit resource allocations, viability constraints and maintenance costs: there must be no universally superior plant that maximizes every trait for free. Support visible population divergence and loss, without requiring full molecular genetics or guaranteed new species.
 
@@ -14,7 +14,7 @@
 
 **Package acceptance evidence:** Heritable changes affect growth, geometry and actual ecological function.
 
-##### P09.02 — Competition, reproduction and succession
+## P09.02 — Competition, reproduction and succession
 
 **Resource competition, reproduction and succession.** Model light interception, water and nutrient availability, spatial occupancy, biomass allocation, litter/decomposition and renewal using shared local fields. Growth, mortality, seed production and recruitment depend on these constraints; shade-tolerant understory may coexist with taller vegetation. Include seed banks, dormancy, dispersal by wind/water/animals where represented, abstract pollination and seed transport by agents and trade. Distinguish seed arrival from successful establishment. Let disturbance, seasonal changes, clearing and abandonment alter recruitment and succession; do not impose a universal fixed grass-to-forest sequence. Preserve patch histories and allow old-growth stands, persistent open land, regeneration or alternative stable communities to arise. Add simple beneficial inter-organism relationships when supported by actual resource exchange and verified consequences; complex fungal networks and detailed symbiosis are optional extensions.
 
@@ -22,7 +22,7 @@
 
 **Package acceptance evidence:** Track renewal, seed movement, resource constraints and coherent individual/cohort state.
 
-##### P09.03 — Vegetation, soil and ecological engineering
+## P09.03 — Vegetation, soil and ecological engineering
 
 **Ecological niche construction.** Repeated cultivation, harvesting, settlement, water use and infrastructure change fertility, vegetation, water distribution and future resource availability. Keep dispersal, succession, regeneration, habitat and local environmental pressures, rather than individual-level ecology everywhere. Model ecological legacy and feedback with aggregate populations when sufficient. Add coarse natural material renewal/depletion, succession and the possibility that abandoned land becomes usable again or remains altered. The key is that organisms and societies modify the conditions inherited by their successors.
 
@@ -32,25 +32,25 @@
 
 **Package acceptance evidence:** A controlled change in vegetation affects water/soil and later plant viability; show genuine succession.
 
-##### P09.04 — Animal functional anatomy and development
+## P09.04 — Animal functional anatomy and development
 
 **Functional anatomy and development (mandatory).** Represent animal phenotypes as constrained compositions of body regions, appendages, covering, sensory capabilities, locomotion, digestion, metabolism, reproduction and cognitive capabilities. Use compact parametric component graphs and development rules rooted in viable ancestral body plans. Inherited dimensions, proportions and compatible functional variations affect actual movement, sensory reach, environmental tolerance, dietary compatibility, resource expenditure, lifespan and reproductive investment as well as silhouette. Model terrestrial and aquatic locomotion; aerial locomotion is a progressive target once the spatial model supports it. Validate compatibility, support and resource costs before expressing a new phenotype. Do not confuse random sprite combinations with viable anatomy. Include growth and age-dependent expression; no free universal improvement. Prefer reusable pixel-art components and generated silhouettes with cached geometry, directional poses and readable animation; visual traits must reflect the simulated phenotype. Radical new body-plan topology, detailed biomechanics and molecular genetics remain research extensions.
 
 **Package acceptance evidence:** Viable fictional phenotypes exhibit corresponding movement, resource needs and development.
 
-##### P09.05 — Evolution and abstract speciation
+## P09.05 — Evolution and abstract speciation
 
 **Evolution, divergence and abstract speciation (mandatory).** Use inherited bounded traits, recombination where applicable, mutation, drift, migration, resource constraints and differential survival/reproduction. Isolation follows actual access and habitat, not an arbitrary species timer. Reconnection may produce gene flow, coexistence or continued divergence. Introduce a documented abstract compatibility model (lineage-related inherited factors and/or reproductive constraints) that can permit persistent divergence into reproductively distinct lineages; avoid defining species solely by appearance, a single genetic distance threshold or elapsed isolation time. Distinguish population, lineage, ecological role and species classification. Record branching ancestry, uncertainty and extinction at the supported resolution. Demonstrate that divergence and reproductive incompatibility are possible without a scripted split, but never require them in every ordinary run. Initial species/body-plan definitions are seeds, not immutable endpoints. No guarantee of arbitrary new organs, biological realism, or indefinite functional novelty.
 
 **Package acceptance evidence:** Track lineage divergence and possible reproductive incompatibility from actual isolation and inherited variation.
 
-##### P09.06 — Animal learning and traditions
+## P09.06 — Animal learning and traditions
 
 **Bounded animal cognition and social traditions (mandatory).** Reuse the common perception, belief, memory, motivation, action and learning interfaces at capability-dependent budgets. Animal behavior depends on what the organism perceives, remembers and can physically do. Include spatial learning, resource and habitat preferences, recognition of familiar individuals, context-sensitive communication, social learning and parental care where appropriate. Group formation and dissolution depend on local incentives, costs and relationships; do not make group membership permanent or species-wide by default. Allow learned migration routes, recurring social arrangements and distinct group traditions to persist through observation and transmission, or disappear when their carriers are lost. Do not encode these behaviors directly into a newborn's learned memory. Keep predisposition, acquired skill and current conditions separate. No animal receives global information or unrestricted access to human cognitive abilities. Use non-graphic ecological interaction categories and bounded abstract outcomes, not realistic instructions for causing harm.
 
 **Package acceptance evidence:** Comparable populations acquire distinct learned behavior; memory and transmission are observable.
 
-##### P09.07 — Food webs, domestication and coevolution
+## P09.07 — Food webs, domestication and coevolution
 
 **Dynamic food webs and ecological engineering (mandatory).** Derive potential food relationships from abstract nutrition, digestive compatibility, availability, access, resource needs and ecological interactions rather than only fixed species-pair lists. Model consumption, renewal, competition, mortality, decomposition and material transfer within declared conservation tolerances. Represent pollination, seed dispersal, vegetation consumption, movement corridors, nutrient redistribution and soil disturbance as actual fluxes or local changes. Preserve relevant effects when organisms are aggregated. Population declines and extinctions may alter other populations and civilian resource availability; recovery is possible but not guaranteed. Use feedbacks, delays and resource limits rather than hidden population resets or forced equilibrium. Report legitimate local collapse separately from numerical instability.
 
@@ -58,7 +58,7 @@
 
 **Package acceptance evidence:** Changing resources affects multiple populations; observe care and feral transitions through genuine dependencies.
 
-##### P09.08 — Resolution, scheduling and capability continuum
+## P09.08 — Resolution, scheduling and capability continuum
 
 **Animal resolution, identity and scheduling (mandatory).** Retain individual records for significant animals, domesticated companions and livestock with relevant individual histories, and social organisms where the intended behavior needs them. Use compact individuals or coherent groups for abundant animals (including schools of fish), and local cohorts or fields for small invertebrates, pollinators and microbial effects. Aggregate demographics, energy/biomass, inherited trait distributions, location, learned traditions where relevant, and interaction fluxes; do not invent exact individual histories from an aggregate. Promotion/demotion of detail must preserve tracked identities, ownership, commitments and relevant lineage evidence. Compare reduced detail with finer reference patches over several generations. Separate locomotion, metabolism, learning, social updates, growth and reproduction on the multirate scheduler; integrate elapsed time, trigger urgent updates from real events and keep off-screen regions causally active. No requirement to simulate every insect, cell or organ.
 
@@ -66,7 +66,7 @@
 
 **Package acceptance evidence:** Compare aggregates with individual reference runs; preserve identity and distinguish experimental capabilities.
 
-##### P09.09 — Ecological health and integrated acceptance
+## P09.09 — Ecological health and integrated acceptance
 
 **Acceptance evidence:** demonstrate viable functional morphology and inheritance; contrasting population trajectories; possible abstract reproductive divergence and reconnection; distinct learned traditions in comparable populations; local food-web changes; and a genuine animal–plant–soil–human feedback. Verify learned familiarity versus inherited changes, care-dependent economic activity, and possible return to independent life under suitable conditions. Compare individual and aggregate results, including off-screen continuity and scheduled thresholds. Test ordinary worlds as well as controlled fixtures; no named species, domestication event, scripted behavior or inevitable historical outcome can substitute for evidence.
 
@@ -78,11 +78,11 @@ Represent health disturbances and recovery as fictional abstract ecological/demo
 
 **Gate:** one playable scenario demonstrates a seasonal water or resource change affecting production, occupation or building condition and prompting a feasible response. A second demonstrates infrastructure changing actual flows or routes. Check conservation within documented approximation tolerances, no invalid negative stocks, recovery and replay. Ecological variation must remain readable and not routinely wipe out every viable settlement without explanation. Required cross-system fixture: erosion or deposition changes the only available connection between two viable populations; verify loss of contact, independent knowledge histories and later reconnection when geography permits. Compare a matched unchanged world. Confirm that divergence is possible without requiring every isolation to produce new technologies. Complete the full contact/transport regression in P10–P11. Test a terrain change affecting building use, reconstruction or abandonment.
 
-**Whole-world integration gate (mandatory):** Run the accumulated world under changing water, erosion and ecology. Verify that changing terrain affects real connectivity, resources, construction, occupation and local knowledge; that agents revise plans and infrastructure where feasible; and that isolated regions can continue developing independently. Recheck the economy, architecture and earlier causal chains. Apply the full protocol in Section 4C.
+**Whole-world integration gate (mandatory):** Run the accumulated world under changing water, erosion and ecology. Verify that changing terrain affects real connectivity, resources, construction, occupation and local knowledge; that agents revise plans and infrastructure where feasible; and that isolated regions can continue developing independently. Recheck the economy, architecture and earlier causal chains. Apply the full [whole-world sign-off](../../discipline/whole-world-signoff.md) protocol.
 
 **Package acceptance evidence:** Pass P08–P09 ecology and environment tests, including non-explicit abstract health states, across suitable simulated generations.
 
 **Milestone-specific feature and whole-world demonstration:** Run a coupled plant–animal–soil–water–human world over appropriate generations, with paired seeds and a geography change. Pass all milestone requirements and gates. Upper-end cognition remains experimental.
 
-Apply the universal exit gate in Section 3.3 and the full Section 4C protocol before sign-off.
+Apply the [universal exit gate](../universal-exit-gate.md) and the full [whole-world sign-off](../../discipline/whole-world-signoff.md) protocol before sign-off.
 

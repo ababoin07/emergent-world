@@ -1,4 +1,4 @@
-# 4B. Additional high-leverage ideas and explicit boundaries
+# High-leverage ideas and explicit boundaries
 
 These are integrated above as shared mechanisms, not extra milestones. Prefer a small working implementation first, and expand only after a causal experiment demonstrates value.
 

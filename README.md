@@ -10,18 +10,21 @@ This repository contains the complete normative specification and execution plan
 
 Start here:
 
-1. Read [AGENTS.md](AGENTS.md) for persistent working rules and the agent execution protocol.
-2. Read [ROADMAP.md](ROADMAP.md) for the full specification index.
+1. Read [AGENTS.md](AGENTS.md) for persistent working rules.
+2. Read [docs/README.md](docs/README.md) — the specification hub.
 3. Check [TASKS.md](TASKS.md) for current work items and [PROGRESS.md](PROGRESS.md) for the latest verified state.
 
 ## Specification layout
+
+See [docs/README.md](docs/README.md) for the full navigation. In brief:
 
 | Path | Contents |
 | --- | --- |
 | [`docs/vision/`](docs/vision/) | Product vision and shared design foundations |
 | [`docs/technical-contract.md`](docs/technical-contract.md) | Technical stack, multirate simulation, spatial and art contracts |
 | [`docs/execution/`](docs/execution/) | Delivery order, agent execution protocol, exit gates, and all 15 milestone specifications |
-| [`docs/discipline/`](docs/discipline/) | Cross-milestone discipline, validation matrices, and whole-world sign-off protocol |
+| [`docs/discipline/`](docs/discipline/) | Cross-milestone discipline and whole-world sign-off protocol |
+| [`docs/validation/`](docs/validation/) | Domain-specific validation matrices |
 
 ## Agent working records
 

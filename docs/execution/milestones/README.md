@@ -33,6 +33,6 @@ Milestones must be completed in order: **P01 → P02 → … → P15**. Do not s
 Every milestone must pass:
 
 1. Its own package acceptance evidence
-2. The [universal exit gate](../universal-exit-gate.md) (Section 3.3)
-3. The [whole-world sign-off protocol](../../discipline/whole-world-signoff.md) (Section 4C)
-4. Relevant [validation matrix](../../discipline/validation-matrix.md) entries (Section 4A)
+2. The [universal exit gate](../universal-exit-gate.md) 
+3. The [whole-world sign-off protocol](../../discipline/whole-world-signoff.md) 
+4. Relevant [validation matrix](../../validation/README.md) entries 

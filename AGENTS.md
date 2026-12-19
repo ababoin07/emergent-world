@@ -6,7 +6,7 @@ Emergent Worlds is an isometric, retro pixel-art god game with emergent architec
 
 ## Normative specification
 
-The complete product specification lives in [`docs/`](docs/). Start with [ROADMAP.md](ROADMAP.md) for the index. The specification defines 15 playable milestones (P01–P15) and 111 work packages. All requirements are mandatory unless explicitly marked experimental or optional.
+The complete product specification lives in [`docs/`](docs/). Start with [docs/README.md](docs/README.md) for the specification hub. The specification defines 15 playable milestones (P01–P15) and 111 work packages. All requirements are mandatory unless explicitly marked experimental or optional.
 
 ## Build and test commands
 

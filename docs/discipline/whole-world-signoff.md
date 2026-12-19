@@ -1,4 +1,4 @@
-# 4C. Mandatory whole-world integration and milestone sign-off
+# Mandatory whole-world integration and milestone sign-off
 
 **Applicability:** Run this complete protocol at every P01–P15 gate. Apply each domain check as soon as its feature is delivered and revalidate it cumulatively.
 
