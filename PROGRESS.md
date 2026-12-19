@@ -3,7 +3,6 @@
 ## Last verified state
 
 - **Build:** N/A (pre-implementation)
-- **Commit:** Initial documentation structure
 - **Completed packages:** None (0/111)
 - **Current milestone:** P01 — Living island and deterministic foundation (not started)
 

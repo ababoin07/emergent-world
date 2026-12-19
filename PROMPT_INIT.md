@@ -10,7 +10,7 @@ You are starting development on **Emergent Worlds**, an isometric retro pixel-ar
 
 1. Read [docs/README.md](docs/README.md) — the specification hub. Skim [docs/vision/product-vision.md](docs/vision/product-vision.md) and [docs/technical-contract.md](docs/technical-contract.md) for the core constraints.
 2. Read [AGENTS.md](AGENTS.md) for working rules.
-3. Audit the repo: check existing files, git state. Document in [PROGRESS.md](PROGRESS.md).
+3. Audit the repo: check existing files and project state. Document in [PROGRESS.md](PROGRESS.md).
 4. Pick **one** stack from the [technical contract](docs/technical-contract.md): C++20+/CMake, C17+/CMake, or Rust/Cargo. Record in [DECISIONS.md](DECISIONS.md). Update [.gitignore](.gitignore).
 5. Create the minimal scaffold: build config + source dir + "hello world" entry point. Verify it builds.
 6. Record build commands in [AGENTS.md](AGENTS.md).
@@ -44,13 +44,6 @@ The very first package is **P01.01 — Repository audit and native build**. Star
 - Record any new decisions in [DECISIONS.md](DECISIONS.md)
 - Update [VALIDATION.md](VALIDATION.md) and [BENCHMARKS.md](BENCHMARKS.md) as applicable
 
-### 4. Commit
-
-- Commit each coherent unit of work with a descriptive message
-- Push to the current branch
-- Keep the main branch playable at all times
-
-### 5. Repeat
 
 Go back to step 1. Find the next package. Continue.
 

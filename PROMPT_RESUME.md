@@ -18,7 +18,6 @@ Read these files to understand the current state:
 4. [AGENTS.md](AGENTS.md) — working rules and build commands
 
 Verify the repository state:
-- Check git log for recent commits
 - Verify the build still passes using commands from [AGENTS.md](AGENTS.md)
 - Check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) for open blockers
 
@@ -47,13 +46,6 @@ Repeat the following until all packages are `verified` or you are genuinely bloc
 - Record any new decisions in [DECISIONS.md](DECISIONS.md)
 - Update [VALIDATION.md](VALIDATION.md) and [BENCHMARKS.md](BENCHMARKS.md) as applicable
 
-### 4. Commit
-
-- Commit each coherent unit of work with a descriptive message
-- Push to the current branch
-- Keep the main branch playable at all times
-
-### 5. Repeat
 
 Go back to step 1. Find the next package. Continue.
 

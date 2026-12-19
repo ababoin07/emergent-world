@@ -33,7 +33,7 @@ Follow [docs/execution/execution-protocol.md](docs/execution/execution-protocol.
 2. Map existing code to package IDs and mark verified work.
 3. Decompose packages into bounded tasks.
 4. Implement small coherent changes with tests.
-5. Record commit, commands, results, limitations and next work.
+5. Record changes, commands, results, limitations and next work.
 6. A package is verified only when its acceptance evidence is observed.
 
 ## Status legend
