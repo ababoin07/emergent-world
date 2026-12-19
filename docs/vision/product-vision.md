@@ -1,0 +1,20 @@
+# 1. Product vision
+
+The player creates or discovers a world, watches it develop, investigates its inhabitants and intervenes when curiosity strikes. There is no mandatory victory condition. A world should be worth observing even without intervention, and the player's actions should produce consequences worth following.
+
+The central differentiator is **emergent architecture**: settlements are not collections of prefabricated houses selected from a technology tree. People discover construction techniques, design structures from reusable components, build them with available materials, occupy and adapt them, and transmit the resulting architectural knowledge. Cities physically embody their history.
+
+The target experience is a single-player sandbox with a continuous loop: imagine → intervene → observe → understand → experiment again. Optional scenarios provide starting conditions and questions rather than scripted historical outcomes.
+
+### Non-negotiable design rules
+
+- **Independent and adaptive tick rates (mandatory):** one authoritative clock is not one universal update rate. Each subsystem, entity, and process within an entity may use a different fixed, adaptive, or event-driven cadence whenever appropriate. Choose rates according to simulated timescale, causal dependencies, accuracy, urgency and measured cost; do not force all processes to run at the fastest rate. See Section 2 and the mandatory sign-off in Section 4C.
+- **Observable fictional battles (mandatory from P12):** use WorldBox as a minimum reference for the recognizable, animated on-map presentation of fictional confrontations, not as a requirement for realistic combat physics, military tactics or copying assets. Visible persistent participants, simple original sprite animation, individually attributable symbolic outcomes and historical continuity are mandatory; aggregate counters or map icons alone cannot satisfy this requirement. See P12.10, P14.02 and P15.03. This is a presentation benchmark, not a claim of tested parity.
+- **Playable increments:** each milestone ends in a complete, launchable game with a meaningful observation or intervention loop; no multi-month engine-only phase. The game must remain playable while new systems are introduced.
+- **Whole-world validation:** a milestone is not complete merely because its individual systems pass their own tests. The complete playable game, including all systems from earlier milestones, must pass integrated causal, long-run, regression and player-experience checks. See Section 4C for the mandatory completion protocol.
+- **Combinatorial content:** prefer shared rules, material properties, topology, agent needs and reusable components to lists of special cases, fixed recipes, scripted outcomes or bespoke content. Add a mechanic only if it creates a meaningful player choice, observable consequence or interaction with existing systems.
+- **Explainable emergence:** events have causes; the player can inspect decisions, relationships, provenance and changes without reading debug logs. Unpredictable does not mean arbitrary.
+- **Architecture first:** prioritize spatial construction, autonomous design, functional buildings, urban development and visible architectural history. Include complex architectural compounds such as castles and palaces as mandatory demonstrations of the common spatial system, not special building classes.
+- **Bounded simulation, not bounded creativity:** approximate processes at the appropriate scale, preserving their causal consequences. Do not equate low visual frequency with low systemic value. Erosion, isolation, memory, access, and inheritance can be powerful because they change what becomes possible next. Runtime resource budgets must be explicit, but the invention model must not impose a fixed technology catalog or a fixed maximum composition depth as a game rule.
+- **No mandatory grind:** provide pause, speed control, meaningful tools, readable notifications and flexible observation. Do not rely on arbitrary progression gates, daily tasks or manufactured rewards.
+

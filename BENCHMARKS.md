@@ -4,24 +4,12 @@ No benchmarks have been recorded yet.
 
 ## Benchmark categories
 
-### Simulation performance
-- Ticks per real second
-- Update latency per subsystem
+- Hardware and build environment
+- Build times
+- Simulated time throughput
+- Per-system update cadence costs
 - Memory usage
-- Entity update throughput
+- Save/load times
+- Long-run stability
 
-### Rendering performance (when implemented)
-- Frame time
-- Draw calls
-- Sprite cache efficiency
-
-### Workload tiers
-Per Section P15.01:
-- 256×256 map: ~100 humans / 400 animals
-- 512×512 map: ~500 humans / 1500 animals
-- 1024×1024 map: ~2000 humans / 5000 animals
-- 2048×2048 map: ~5000 humans / 15000 animals (experimental)
-
-## Hardware
-
-To be recorded when benchmarks are run.
+Benchmarks should be recorded at each milestone gate as required by the [universal exit gate](docs/execution/universal-exit-gate.md) (Section 3.3).

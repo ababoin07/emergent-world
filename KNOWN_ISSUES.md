@@ -4,15 +4,8 @@ No known issues yet. This file will track defects and technical debt as developm
 
 ## Issue tracking
 
-| ID | Severity | Description | Status |
-|----|----------|-------------|--------|
-| - | - | - | - |
+Record reproducible defects with severity, technical debt, and deferred experimental scope here.
 
 ## Deferred experimental scope
 
-Per the roadmap, the following are research extensions, not mandatory for initial milestones:
-- Molecular genetics simulation
-- Full natural-language processing
-- Particle-level geology
-- Realistic combat physics
-- Detailed structural engineering solver
+Experimental features are non-blocking unless explicitly promoted by an approved scope change (see [cross-milestone discipline](docs/discipline/cross-milestone.md)).

@@ -1,29 +1,17 @@
 # DECISIONS.md — Technical decisions log
 
-## 2025-01-15 — Initial stack selection
+Dated technical decisions, alternatives considered, consequences and reversal conditions.
 
-**Decision:** Use Rust with Cargo as the implementation stack.
+## 2025-01-15 — Project initialization
+
+**Decision:** Initialize repository with split documentation structure from ROADMAP_OPEN_ENDED_V15.
+
+**Context:** The roadmap was provided as a single 259KB markdown file (1423 lines). It was split into 27 focused files under `docs/` for navigability by development agents, while preserving the agent working records (AGENTS.md, TASKS.md, etc.) at the repository root as required by the execution protocol (Section 3.2).
 
 **Alternatives considered:**
-- C++20 with CMake: Rejected due to longer development cycles and memory safety concerns
-- C17 with CMake: Rejected due to lack of modern tooling and safety features
+- Keep as a single monolithic file — rejected due to poor navigability for agents
+- Split by milestone only — rejected in favor of topical grouping (vision, technical, execution, discipline)
 
-**Consequences:**
-- Strong type system and memory safety without garbage collection
-- Excellent tooling (cargo, clippy, rustfmt)
-- Good performance for simulation workloads
-- Active ecosystem for needed libraries
+**Consequences:** Specification is now distributed across `docs/vision/`, `docs/execution/`, `docs/discipline/`, plus `docs/technical-contract.md`. ROADMAP.md serves as the master index.
 
-**Reversal conditions:** If Rust toolchain issues arise or performance targets cannot be met, reconsider C++20.
-
-## 2025-01-15 — Project structure
-
-**Decision:** Separate simulation, presentation, and IO into distinct modules.
-
-**Rationale:** Maintains clean separation between authoritative state and rendering, as required by the technical contract.
-
-## 2025-01-15 — Multirate scheduler design
-
-**Decision:** Use an event queue with integer tick deadlines rather than a universal tick loop.
-
-**Rationale:** Allows different subsystems to update at different cadences while maintaining a single authoritative clock, as required by Section 2 of the roadmap.
+**Reversal conditions:** If the single-file format proves easier for agent consumption, the split can be reverted.

@@ -1,33 +1,15 @@
 # VALIDATION.md — Validation evidence
 
+Automated, integration and manual playtest evidence. Record seeds, commands and outcomes.
+
 ## Test results
 
 No tests have been run yet. This file will track validation evidence as development progresses.
 
-## Test categories
+## Validation matrix
 
-### Unit tests
-- Core types (IDs, clock, geometry)
-- Scheduler correctness
-- Terrain generation determinism
-- Entity lifecycle
+The validation requirements are defined in [docs/discipline/validation-matrix.md](docs/discipline/validation-matrix.md) (Section 4A). Record evidence here as each milestone's validation matrix is applied.
 
-### Integration tests
-- Full world simulation runs
-- Save/load round-trips
-- Multi-system interactions
+## Whole-world sign-off
 
-### Playtest evidence
-- Manual playtesting sessions
-- Player experience feedback
-
-## Validation protocol
-
-Per Section 4C of the roadmap, each milestone requires:
-1. Subsystem and regression checks
-2. Integrated normal-world runs
-3. Cross-system causal chains
-4. Counterfactual and failure/recovery checks
-5. Long-run coherence
-6. Persistence and presentation
-7. Evidence and sign-off
+The sign-off protocol is defined in [docs/discipline/whole-world-signoff.md](docs/discipline/whole-world-signoff.md) (Section 4C). Record milestone sign-off evidence here.
