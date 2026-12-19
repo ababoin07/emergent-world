@@ -1,5 +1,7 @@
 # Animated fictional battle presentation — validation matrix
 
+**Applicable milestones:** P12–P15. Specifically P12.10 (individuals/animation), P14.02 (inspection), P15.03 (regression).
+
 | Requirement | Mandatory evidence |
 | --- | --- |
 | P12.10 — individuals | Ordinary world view contains identifiable individual sprites in a real local fictional event; symbolic outcome is attributable and reconciled with persistent life-state. |

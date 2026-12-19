@@ -4,7 +4,7 @@
 
 - [Cross-milestone rules](#cross-milestone-rules)
 - [Common acceptance invariants](#common-acceptance-invariants)
-- [Validation matrix](validation/README.md)
+- [Validation matrix](../validation/README.md)
 - [High-leverage ideas and boundaries](high-leverage-ideas.md)
 - [Whole-world sign-off protocol](whole-world-signoff.md)
 

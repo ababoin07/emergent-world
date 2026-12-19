@@ -1,5 +1,7 @@
 # Vegetation and multirate scheduling — validation matrix
 
+**Applicable milestones:** P01–P15. Vegetation introduced in P01, expanded in P08–P09. Multirate scheduling applies at all milestones.
+
 | Experiment | Required observable evidence |
 | --- | --- |
 | Inherited plant variation | Seeded reproduction yields viable inherited differences, traceable at the modeled resolution; mutations are reproducible and bounded. |

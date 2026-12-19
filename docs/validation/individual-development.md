@@ -1,5 +1,7 @@
 # Individual development, science and institutions — validation matrix
 
+**Applicable milestones:** P01–P15. Introduced in P01, expanded in P02.
+
 | Experiment | Required observable evidence |
 | --- | --- |
 | Genotype, expression and development | Seeded recombination/mutation; expressed predispositions distinct from acquired skills; different environments alter outcomes without changing ancestry; no deterministic group ranking. |

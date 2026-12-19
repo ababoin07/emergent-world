@@ -1,5 +1,7 @@
 # Cognition and learning — validation matrix
 
+**Applicable milestones:** P01–P15. Cognitive model introduced in P01, expanded in P02 and alongside relevant domains.
+
 | Experiment | Required observable evidence |
 | --- | --- |
 | Epistemic isolation | Hidden world changes do not affect a decision until a legitimate observation or message changes relevant beliefs; false beliefs can persist and be corrected. |

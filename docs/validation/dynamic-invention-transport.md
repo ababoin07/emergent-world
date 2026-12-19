@@ -1,5 +1,7 @@
 # Civilian dynamic invention and transport — validation matrix
 
+**Applicable milestones:** P03–P15. Key focus: P03–P04 (mobile identity), P05–P07 (assemblies/production), P08–P09 (environmental coupling), P10–P11 (transport/trade), P12–P13 (institutions/history), P14–P15 (revalidation).
+
 | Test | Required evidence | First milestone |
 |---|---|---|
 | Mobile identity and space | Same occupants, inventory, claims and geometry survive relocation and reload | P03–P04 |

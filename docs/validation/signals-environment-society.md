@@ -1,5 +1,7 @@
 # Signals, lighting, environment, culture, displacement and conflict — validation matrix
 
+**Applicable milestones:** P04–P15. Key focus: P04–P08 (architecture/light/environment), P10–P11 (communication/travel), P12 (society/conflict), P13–P15 (preservation/regression).
+
 | Requirement | Mandatory evidence in ordinary integrated worlds |
 | --- | --- |
 | P04.07 / P10.07 / P11.07 | Civic notice received locally, altered by actual obstruction or environment, relayed with delay, interrupted and restored; no instant remote knowledge. |

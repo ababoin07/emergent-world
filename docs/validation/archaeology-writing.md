@@ -1,5 +1,7 @@
 # Archaeology and writing — validation matrix
 
+**Applicable milestones:** P01–P15. Key focus: P01–P07 (identity/records), P08–P09 (burial/exposure), P10–P11 (convention divergence), P12–P13 (full chain), P14–P15 (inspection/scale).
+
 | Test | Required evidence |
 |---|---|
 | Material continuity (P01–P04) | A ruin or reused component derives from actual earlier geometry and retains valid identity/provenance; destroyed objects are not resurrected by a query. |

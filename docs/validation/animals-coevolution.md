@@ -1,5 +1,7 @@
 # Animals and coevolution — validation matrix
 
+**Applicable milestones:** P01–P15 (from P01 onward). Key focus: P05–P07 (economic/care), P08–P09 (ecological/evolutionary), P10–P11 (movement/heritage), P14–P15 (revalidation).
+
 | Experiment | Required observable evidence |
 | --- | --- |
 | Functional morphology | A heritable phenotype difference changes appearance and a real supported physiological or ecological capability, with costs and viability constraints. |
